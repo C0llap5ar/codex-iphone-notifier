@@ -1423,9 +1423,9 @@ function Update-UiButtonState {
     }
     elseif ($monitorRunning) {
         $controls.ActionNotes.Text = Get-LocalizedText "ActionNotesMonitorOnly"
-        $controls.HeaderStatus.Text = Get-LocalizedText "PartialServiceState"
-        Set-StatusIndicatorVisual -SolidIndicator $controls.HeaderStatusEllipse -HaloIndicator $controls.HeaderStatusHalo -SolidColor "#FFFF9500" -HaloColor "#22FF9500"
-        Set-MetaBadgeVisual -Text (Get-LocalizedText "MonitorOnly") -Foreground "#FF8A5607" -Background "#FFFFFAF2" -BorderBrush "#FFF3DFC0"
+        $controls.HeaderStatus.Text = Get-LocalizedText "MonitorHealthy"
+        Set-StatusIndicatorVisual -SolidIndicator $controls.HeaderStatusEllipse -HaloIndicator $controls.HeaderStatusHalo -SolidColor "#FF34C759" -HaloColor "#2234C759"
+        Set-MetaBadgeVisual -Text (Get-LocalizedText "MonitorOnly") -Foreground "#FF216E3A" -Background "#FFF4FBF6" -BorderBrush "#FFD6ECDC"
     }
     else {
         $controls.ActionNotes.Text = Get-LocalizedText "ActionNotesDashboardOnly"

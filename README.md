@@ -82,6 +82,7 @@ The repository also includes a WPF-based desktop GUI with:
 - Error and diagnostic summaries
 - Startup toggle
 - Tray behavior
+- A running notification monitor is shown as healthy when the optional dashboard is stopped.
 - Local cleanup and rebuild action
 
 For the current Windows packaging pass, the most practical GUI build is the `ps2exe` release in `dist/CodexMonitorGui-ps2exe/`.

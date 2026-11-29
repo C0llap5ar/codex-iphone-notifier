@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+- Display a healthy status when the notification monitor is running and the optional dashboard is stopped. Include English and Chinese status text.
+
 ## [0.1.0] - 2026-06-23
 
 ### Added
