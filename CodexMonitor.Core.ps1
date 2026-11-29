@@ -1,4 +1,4 @@
-$script:CodexMonitorRepoRoot = if ($PSScriptRoot) { $PSScriptRoot } elseif ($ScriptRoot) { $ScriptRoot } else { (Get-Location).Path }
+﻿$script:CodexMonitorRepoRoot = if ($PSScriptRoot) { $PSScriptRoot } elseif ($ScriptRoot) { $ScriptRoot } else { (Get-Location).Path }
 $script:CodexMonitorMonitorDir = Join-Path $script:CodexMonitorRepoRoot "outputs\codex-task-monitor"
 $script:CodexMonitorPaths = @{
     MonitorConfig = Join-Path $script:CodexMonitorMonitorDir "CodexTaskMonitor.config.json"

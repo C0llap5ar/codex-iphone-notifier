@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+- Read session tails in bounded blocks and reuse parsed events while file metadata is unchanged.
+- Parse structured task completion records and filter subagent and non-completion output.
+- Coalesce an existing startup backlog into its latest completion, keeping that event eligible for delivery retries.
+- Add synthetic regression coverage for completion filtering, cache reuse, appended and partial records, and file truncation.
+
 ## [0.1.0] - 2026-06-23
 
 ### Added
