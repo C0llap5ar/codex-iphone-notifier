@@ -27,6 +27,8 @@ If you want Codex to finish a task and quietly ping your phone, this is the prac
 ## What it does
 
 - Watches `~/.codex/sessions` for new `task_complete` events
+- Filters structured main-turn completion records and caches unchanged session tails to reduce polling work.
+- Sends only the latest missed completion when restarting with an existing notification state. New completions continue to be delivered normally.
 - Sends Bark push notifications to iPhone
 - Runs a local monitor and optional local dashboard
 - Includes a Windows desktop GUI for daily use
